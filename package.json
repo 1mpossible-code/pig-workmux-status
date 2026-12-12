@@ -1,0 +1,11 @@
+{
+  "name": "pig-workmux-status",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Report PiG activity and approval prompts to Workmux in tmux.",
+  "pi": {
+    "extensions": [
+      "extensions/workmux-status"
+    ]
+  }
+}
