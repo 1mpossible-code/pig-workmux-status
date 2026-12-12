@@ -2,15 +2,17 @@
 
 Report PiG activity and approval prompts to Workmux in tmux.
 
-Requires `workmux` on `PATH`. Reports working, waiting, and done status; optionally tracks Safe Guard confirmations and subagent activity. Updates the tmux pane title when running interactively. Prompt text is sent to the local Workmux process for status notifications.
+**What it changes:** It connects PiG to Workmux in tmux so you can see when a session is working, waiting, or done. It also updates the pane title in interactive sessions and can track Safe Guard confirmations and subagent activity. It complements Workmux rather than replacing it. Prompt text is passed to the local Workmux process for status notifications.
 
 ## Install
 
-Requires PiG and Go 1.26 or newer. If you already load a local copy of `workmux-status`, remove that entry before installing this package to avoid duplicate registrations.
+Requires PiG, Go 1.26 or newer, and `workmux` on `PATH`. If you already load a local copy of `workmux-status`, remove that entry before installing this package to avoid duplicate registrations.
 
 ```sh
 pig install git:https://github.com/1mpossible-code/pig-workmux-status.git
 ```
+
+Restart PiG in a Workmux-managed tmux pane, then start a turn to see the status update. To uninstall the bridge, use `pig remove` with the same Git URL; Workmux itself is unaffected.
 
 ## Check a checkout
 
